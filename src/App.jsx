@@ -1,16 +1,22 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
-import './App.css'
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+import Features from "./components/Features";
+import Showcase from "./components/Showcase";
+import Testimonials from "./components/Testimonials";
+import Footer from "./components/Footer";
+import FloatingLeaves from "./components/FloatingLeaves";
 
 function App() {
   return (
-    <div style={{ textAlign: "center", padding: "50px" }}>
-      <h1>Nova Blanc</h1>
-      <p>Empowering Climate Solutions Through Innovation</p>
-      <button>Learn More</button>
-    </div>
+    <>
+      <FloatingLeaves />
+      <Navbar />
+      <Hero />
+      <Features />
+      <Showcase />
+      <Testimonials />
+      <Footer />
+    </>
   );
 }
 
